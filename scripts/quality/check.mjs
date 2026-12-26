@@ -62,7 +62,7 @@ async function browserChecks(base) {
       const article = await page.locator('#archive a[href*="/2026/11/"][href*="cloudflare"]').first().getAttribute('href');
       for (const width of [375,768,1280]) {
         await page.setViewportSize({width,height:850});
-        for (const path of ['','about/','posts/','projects/','projects/portfolio/','books/','books/teamveiligheid/',article.slice(1+lang.length)]) {
+        for (const path of ['','about/','about/military/','posts/','projects/','projects/portfolio/','books/','books/teamveiligheid/',article.slice(1+lang.length)]) {
           await page.goto(base+lang+path);
           await page.evaluate(() => document.fonts.ready);
           if (process.env.PREVIEW_DIR && !lang && !path)

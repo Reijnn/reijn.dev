@@ -72,10 +72,10 @@ other = "Education"
 other = "Certifications"
 
 [cvCivilian]
-other = "Civilian"
+other = "View civilian CV"
 
 [cvMilitary]
-other = "Military"
+other = "View military CV"
 
 [cvLanguages]
 other = "Languages"

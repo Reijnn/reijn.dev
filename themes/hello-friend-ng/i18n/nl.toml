@@ -72,10 +72,10 @@ other = "Opleiding"
 other = "Diploma's en certificaten"
 
 [cvCivilian]
-other = "Civiel"
+other = "Bekijk civiel cv"
 
 [cvMilitary]
-other = "Defensie"
+other = "Bekijk Defensie-cv"
 
 [cvLanguages]
 other = "Talen"

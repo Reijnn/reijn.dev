@@ -1,22 +1,23 @@
 {{- /* The About page with the CV: /about/ (civilian) and /about/military/. The page's front matter sets the profile and headline;
-       the About text sits between the header and the CV, and the military page borrows it from /about/.
+       the About text sits between the header and the CV, and a page without its own text borrows it from /about/.
        One column in reading order, so readers, printouts and CV parsers see the same sequence. */ -}}
 {{ define "main" }}
 {{ $p := .Params.profile }}
 {{ $cv := hugo.Data.cv }}
 <div class="content">
     <main id="content" class="post cv">
-        {{/* Above the header, so the switch sits in the same spot on both versions whatever the header holds */}}
-        <div class="cv-top">
-            <nav class="cv-switch" aria-label="CV">
-                {{ range $v := slice (dict "path" "/about" "label" "cvCivilian") (dict "path" "/about/military" "label" "cvMilitary") }}
-                    {{ with site.GetPage $v.path }}<a href="{{ .RelPermalink }}"{{ if eq .Params.profile $p }} aria-current="page"{{ end }}>{{ i18n $v.label }}</a>{{ end }}
-                {{ end }}
-            </nav>
-        </div>
-        <header>
-            <h1>{{ $cv.person.name }}</h1>
-            <p class="cv-headline">{{ .Params.headline }}</p>
+        {{/* The two sides of one card. The language is in the transition name, so only turning the card over flips it, not switching language */}}
+        {{ $military := eq $p "military" }}
+        <header class="cv-card{{ if $military }} cv-card-back{{ end }}" style="view-transition-name: cv-card-{{ site.Language.Lang }}">
+            {{ with resources.Get (strings.TrimPrefix "/" site.Params.portrait.path) | fingerprint }}
+                <img class="circle" src="{{ .RelPermalink }}" alt="" width="124" height="124">
+            {{ end }}
+            <div>
+                <h1>{{ $cv.person.name }}</h1>
+                <p class="cv-headline">{{ .Params.headline }}</p>
+                <p class="cv-card-line">{{ .Params.cardLine }}</p>
+            </div>
+            {{ with site.GetPage (cond $military "/about" "/about/military") }}<a class="cv-turn" href="{{ .RelPermalink }}"><span aria-hidden="true">⟲</span> {{ i18n (cond $military "cvCivilian" "cvMilitary") }}</a>{{ end }}
         </header>
 
         <div class="cv-intro">{{ with .Content }}{{ . }}{{ else }}{{ .Parent.Content }}{{ end }}</div>
