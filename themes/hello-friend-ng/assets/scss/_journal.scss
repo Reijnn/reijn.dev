@@ -56,6 +56,7 @@ a:hover, .menu [aria-current], .languages [aria-current] { color: var(--accent);
   justify-content: space-between;
   a { color: var(--accent); font-weight: 600; font-size: .93rem; padding-block: .7rem; }
 }
+.home { display: grid; align-content: center; }
 .intro {
   text-align: center;
   padding: 1.2rem 0;

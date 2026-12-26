@@ -17,25 +17,5 @@
       {{ end }}
     </div>
   </header>
-  {{ with site.GetPage "/posts" }}
-    <section>
-      <div class="heading"><h2>{{ i18n "latest" }}</h2><a href="{{ .RelPermalink }}">{{ i18n "allPosts" }} →</a></div>
-      {{ range first 3 .RegularPages.ByDate.Reverse }}
-        <a class="entry" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format "Jan 2006" .Date }}</time></a>
-      {{ end }}
-    </section>
-  {{ end }}
-  {{ with site.GetPage "/projects" }}
-    <section>
-      <div class="heading"><h2>{{ i18n "selected" }}</h2><a href="{{ .RelPermalink }}">{{ i18n "allWork" }} →</a></div>
-      {{ range where .RegularPages "Params.featured" true }}{{ partial "entry.html" . }}{{ end }}
-    </section>
-  {{ end }}
-  {{ with where (site.GetPage "/books").RegularPages "Params.status" "reading" }}
-    <section>
-      <div class="heading"><h2>{{ i18n "reading" }}</h2><a href="{{ "books/" | relLangURL }}">{{ i18n "allBooks" }} →</a></div>
-      {{ range . }}<a class="entry" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ .Params.author }}</span></a>{{ end }}
-    </section>
-  {{ end }}
 </main>
 {{ end }}

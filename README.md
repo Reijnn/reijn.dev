@@ -49,7 +49,7 @@ Articles use `topics: [software, privacy, infra, personalGrowth]` (choose the
 relevant ones). Use `collection: reijn` for the site series. The optional
 `reading` list links articles and books using Hugo paths such as
 `/books/teamveiligheid`. Book entries accept a short `takeaway`. Five-star
-books appear in favourites and `status: reading` puts a book on the homepage.
+books appear in favourites and `status: reading` puts a book at the top of the books page.
 
 ## Quality checks
 
