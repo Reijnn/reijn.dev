@@ -1,4 +1,5 @@
 ---
+group: military
 title: "Instructor, Instruction Group Training & Coaching - Koninklijke Landmacht"
 description: "Instructor (sergeant) at the Instructiegroep Opleiden & Begeleiden of the Royal Netherlands Army reserve: teaching, coaching and assessing reservists."
 date: 2026-02-01T00:00:00+01:00

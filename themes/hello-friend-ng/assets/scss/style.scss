@@ -1,6 +1,5 @@
 /* Must be loaded before everything else */
 @use "normalize";
-@use "flag-icons";
 
 /* Main stuff */
 @use "variables";
@@ -20,3 +19,5 @@
 @use "books";
 @use "404" as not-found;
 @use "cv";
+
+@use "journal";

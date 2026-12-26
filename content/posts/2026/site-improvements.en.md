@@ -1,4 +1,6 @@
 ---
+topics: [privacy, software]
+collection: reijn
 title: "Improving reijn.dev: Performance, Privacy, and a Custom Theme Fork"
 date: 2026-04-05T12:00:00+02:00
 draft: false

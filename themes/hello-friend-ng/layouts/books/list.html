@@ -1,35 +1,22 @@
 {{ define "main" }}
-    <div class="content">
-        <main class="posts">
-            <h1>{{ .Title }}</h1>
-
-            {{ if .Content }}
-                <div class="content">{{ .Content }}</div>
-            {{ end }}
-
-            {{ with where .Pages "Params.status" "reading" }}
-                <div class="posts-group">
-                    <div class="post-year books-year">{{ i18n "now" }}</div>
-
-                    <ul class="books-grid">
-                        {{ range . }}
-                            <li>{{ partial "book-card.html" . }}</li>
-                        {{ end }}
-                    </ul>
-                </div>
-            {{ end }}
-
-            {{ range (where .Pages "Params.status" "!=" "reading").GroupByDate "2006" }}
-                <div class="posts-group">
-                    <div class="post-year books-year">{{ .Key }}</div>
-
-                    <ul class="books-grid">
-                        {{ range .Pages }}
-                            <li>{{ partial "book-card.html" . }}</li>
-                        {{ end }}
-                    </ul>
-                </div>
-            {{ end }}
-        </main>
-    </div>
+<main id="content" class="journal">
+  <h1>{{ .Title }}</h1>
+  {{ $finished := (where .RegularPages "Params.status" "ne" "reading").ByDate.Reverse }}
+  {{ range slice (dict "label" "reading" "pages" (where .RegularPages "Params.status" "reading")) (dict "label" "recent" "pages" (first 4 $finished)) (dict "label" "older" "pages" (after 4 $finished)) }}
+    {{ if .pages }}
+      <section>
+        <h2>{{ i18n .label }}</h2>
+        <ul class="books-grid">
+          {{ range .pages }}<li>{{ partial "book-card.html" . }}</li>{{ end }}
+        </ul>
+      </section>
+    {{ end }}
+  {{ end }}
+  {{ with where $finished "Params.rating" 5 }}
+    <section>
+      <h2>{{ i18n "favourites" }}</h2>
+      {{ range . }}<a class="entry" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ .Params.takeaway }}</span></a>{{ end }}
+    </section>
+  {{ end }}
+</main>
 {{ end }}

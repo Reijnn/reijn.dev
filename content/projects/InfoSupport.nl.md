@@ -1,4 +1,5 @@
 ---
+group: professional
 title: "Technisch Integrator - Info Support"
 description: "Technisch integrator in het DevOps-team van Info Support: koppelingen ontwerpen en bouwen tussen de systemen van verschillende klanten."
 date: 2020-03-01T00:00:00+01:00

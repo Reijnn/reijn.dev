@@ -72,10 +72,10 @@ other = "Education"
 other = "Certifications"
 
 [cvCivilian]
-other = "Civilian"
+other = "View civilian CV"
 
 [cvMilitary]
-other = "Military"
+other = "View military CV"
 
 [cvLanguages]
 other = "Languages"
@@ -99,3 +99,93 @@ other = "Share on LinkedIn"
 
 [shareWhatsApp]
 other = "Share on WhatsApp"
+
+[navabout]
+other = "About"
+
+[navprojects]
+other = "Work"
+
+[navposts]
+other = "Writing"
+
+[navbooks]
+other = "Books"
+
+[language]
+other = "Language"
+
+[intro]
+other = "I help teams turn business needs into software they can build. Here I write about software, privacy and the decisions behind this site."
+
+[viewWork]
+other = "View my work"
+
+[aboutMe]
+other = "About me"
+
+[coffee]
+other = "Buy me a coffee"
+
+[professional]
+other = "Professional work"
+
+[personal]
+other = "Open source & personal projects"
+
+[military]
+other = "Military service"
+
+[upcoming]
+other = "Upcoming"
+
+[featured]
+other = "Featured"
+
+[archive]
+other = "All articles"
+
+[topic]
+other = "Filter by topic"
+
+[allTopics]
+other = "All topics"
+
+[software]
+other = "Software engineering"
+
+[privacy]
+other = "Privacy"
+
+[infra]
+other = "Infrastructure"
+
+[personalGrowth]
+other = "Personal development"
+
+[seriesTitle]
+other = "Building reijn.dev"
+
+[related]
+other = "Related reading"
+
+[recent]
+other = "Recently finished"
+
+[favourites]
+other = "Favourites · 5 stars"
+
+[takeaway]
+other = "A practical takeaway"
+
+[older]
+other = "Earlier reads"
+
+[skip]
+other = "Skip to content"
+
+[tak]
+other = "Fixed Mumble authentication for the ATAK Vx plugin."
+
+[hugoContrib]
+other = "My contributions to the Hugo theme this site started with."

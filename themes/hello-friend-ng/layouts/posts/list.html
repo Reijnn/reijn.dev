@@ -1,0 +1,25 @@
+{{ define "main" }}
+<main class="journal" id="content">
+  <div class="heading"><h1>{{ .Title }}</h1>{{ with .OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}</div>
+  {{ with where .RegularPages "Params.featured" true }}
+    <section class="featured">
+      <h2>{{ i18n "featured" }}</h2>
+      {{ range . }}{{ partial "entry.html" . }}{{ end }}
+    </section>
+  {{ end }}
+  <section>
+    <div class="heading">
+      <h2>{{ i18n "archive" }}</h2>
+      <select id="topic" hidden aria-label="{{ i18n "topic" }}">
+        <option value="">{{ i18n "allTopics" }}</option>
+        {{ range slice "software" "privacy" "infra" "personalGrowth" }}
+          <option value="{{ . }}">{{ i18n . }}</option>
+        {{ end }}
+      </select>
+    </div>
+    <div id="archive">
+      {{ range .RegularPages.ByDate.Reverse }}{{ partial "entry.html" . }}{{ end }}
+    </div>
+  </section>
+</main>
+{{ end }}

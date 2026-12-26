@@ -1,4 +1,7 @@
 ---
+topics: [software, infra]
+collection: reijn
+featured: true
 title: "reijn.dev gemeten: 79% lichter en sneller op elke pagina"
 date: 2026-10-18T21:00:00+02:00
 draft: false

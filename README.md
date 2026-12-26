@@ -37,3 +37,32 @@ Based on [hello-friend-ng](https://github.com/rhazdon/hugo-theme-hello-friend-ng
 ## License
 
 Content is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Code is MIT.
+
+## Editing the site
+
+Keep English and Dutch front matter in sync. Mark a project or article with
+`featured: true` to highlight it. Projects use `group: professional`, `personal`
+or `military`. Use a future start date and an earlier publishDate for an
+announced assignment. The upcoming label disappears on the first build after it starts.
+
+Articles use `topics: [software, privacy, infra, personalGrowth]` (choose the
+relevant ones). Use `collection: reijn` for the site series. The optional
+`reading` list links articles and books using Hugo paths such as
+`/books/teamveiligheid`. Book entries accept a short `takeaway`. Five-star
+books appear in favourites and `status: reading` puts a book at the top of the books page.
+
+## Quality checks
+
+The PR workflow uses a separate test installation. From the repository root run
+
+```sh
+npm ci --prefix scripts/quality
+scripts/quality/node_modules/.bin/playwright install chromium
+npm run check
+```
+
+The check builds into a temporary directory, validates internal paths and
+translation pairs, and tests both languages in Chromium at 375, 768 and
+1280 pixels. It runs axe in light and dark mode and Lighthouse on the English
+homepage and writing archive. The budgets are 95 performance, 100 accessibility,
+110 KB transferred per audited page and 20 KB compressed HTML per main section.

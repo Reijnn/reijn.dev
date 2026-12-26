@@ -1,4 +1,6 @@
 ---
+topics: [infra]
+collection: reijn
 title: "reijn.dev verhuist van Firebase naar Cloudflare"
 date: 2026-11-01T17:00:00+01:00
 draft: false

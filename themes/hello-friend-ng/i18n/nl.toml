@@ -72,10 +72,10 @@ other = "Opleiding"
 other = "Diploma's en certificaten"
 
 [cvCivilian]
-other = "Civiel"
+other = "Bekijk civiel cv"
 
 [cvMilitary]
-other = "Defensie"
+other = "Bekijk Defensie-cv"
 
 [cvLanguages]
 other = "Talen"
@@ -99,3 +99,93 @@ other = "Delen op LinkedIn"
 
 [shareWhatsApp]
 other = "Delen op WhatsApp"
+
+[navabout]
+other = "Over mij"
+
+[navprojects]
+other = "Werk"
+
+[navposts]
+other = "Artikelen"
+
+[navbooks]
+other = "Boeken"
+
+[language]
+other = "Taal"
+
+[intro]
+other = "Ik help teams om de wensen van een organisatie te vertalen naar concrete plannen voor software. Hier schrijf ik over software, privacy en de keuzes achter deze site."
+
+[viewWork]
+other = "Bekijk mijn werk"
+
+[aboutMe]
+other = "Over mij"
+
+[coffee]
+other = "Trakteer me op koffie"
+
+[professional]
+other = "Opdrachten"
+
+[personal]
+other = "Open source en eigen projecten"
+
+[military]
+other = "Defensie"
+
+[upcoming]
+other = "Binnenkort"
+
+[featured]
+other = "Uitgelicht"
+
+[archive]
+other = "Alle artikelen"
+
+[topic]
+other = "Filter op onderwerp"
+
+[allTopics]
+other = "Alle onderwerpen"
+
+[software]
+other = "Softwareontwikkeling"
+
+[privacy]
+other = "Privacy"
+
+[infra]
+other = "Infrastructuur"
+
+[personalGrowth]
+other = "Persoonlijke ontwikkeling"
+
+[seriesTitle]
+other = "Bouwen aan reijn.dev"
+
+[related]
+other = "Verder lezen"
+
+[recent]
+other = "Onlangs uitgelezen"
+
+[favourites]
+other = "Favorieten · 5 sterren"
+
+[takeaway]
+other = "Een praktisch inzicht"
+
+[older]
+other = "Eerder gelezen"
+
+[skip]
+other = "Naar de inhoud"
+
+[tak]
+other = "De Mumble-authenticatie voor de ATAK Vx-plugin gerepareerd."
+
+[hugoContrib]
+other = "Mijn bijdragen aan het Hugo-thema waarmee deze site begon."

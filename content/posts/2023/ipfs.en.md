@@ -1,4 +1,5 @@
 ---
+topics: [infra]
 title: "Hosting Hugo Websites on IPFS"
 description: "A step-by-step guide to building a Hugo site and publishing it on IPFS, the peer-to-peer InterPlanetary File System."
 date: 2023-10-30T20:05:27+01:00

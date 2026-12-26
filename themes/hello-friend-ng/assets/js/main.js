@@ -12,3 +12,15 @@ document.querySelector(".theme-toggle")?.addEventListener("click", () => {
     .querySelector(".utterances-frame")
     ?.contentWindow.postMessage({ type: "set-theme", theme: `github-${next}` }, "https://utteranc.es");
 });
+
+const topic = document.querySelector("#topic");
+if (topic) {
+  topic.hidden = false;
+  function filterArticles() {
+    for (const article of document.querySelectorAll("#archive .entry")) {
+      article.hidden = Boolean(topic.value && !article.dataset.topics?.split(" ").includes(topic.value));
+    }
+  }
+  topic.addEventListener("change", filterArticles);
+  window.addEventListener("pageshow", filterArticles);
+}

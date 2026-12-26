@@ -1,4 +1,5 @@
 ---
+group: professional
 title: "Scrum Master - Koninklijke Landmacht"
 description: "Scrum Master at the Royal Netherlands Army from January 2027, through ilionx, at COMMIT in Utrecht."
 date: 2027-01-01T00:00:00+01:00
@@ -16,4 +17,4 @@ __Department__: COMMIT, Utrecht
 
 __Certifications__
 
-Professional Scrum Master I (2017) · Professional Scrum Master II (2019) · Leading SAFe (expected November 2026)
+Professional Scrum Master I (2017) · Professional Scrum Master II (2019) · Leading SAFe (expected March 2027)

@@ -1,4 +1,5 @@
 ---
+group: professional
 title: "Management Consultant - ilionx"
 description: "Management consultant at ilionx since 2024, on assignment at Dutch Customs as product owner and technical business analyst."
 date: 2024-01-01T00:00:00+01:00

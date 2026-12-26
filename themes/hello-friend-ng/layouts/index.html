@@ -1,25 +1,21 @@
 {{ define "main" }}
-    <div class="content-center">
-        <main>
-            <div>
-                {{ with .Site.Params.Portrait.Path }}{{ with resources.Get (strings.TrimPrefix "/" .) | fingerprint }}
-                <img src="{{ .RelPermalink }}" class="circle" alt="{{ site.Params.Portrait.Alt }}" width="{{ site.Params.Portrait.MaxWidth }}" height="{{ site.Params.Portrait.MaxHeight }}" fetchpriority="high" />
-                {{ end }}{{ end }}
-
-                <h1>{{ .Site.Title }}</h1>
-
-                {{- with .Site.Params.homeSubtitle }}
-                    <p>{{.}}</p>
-                {{- end }}
-
-                {{- with .Site.Params.social }}
-                    <div>
-                        {{ range . -}}
-                            &nbsp; <a href="{{ .url }}" rel="me noopener" title="{{ .name | humanize }}">{{ partial "svg.html" . }}</a> &nbsp;
-                        {{- end -}}
-                    </div>
-                {{- end }}
-            </div>
-        </main>
+<main id="content" class="journal home">
+  <header class="intro">
+    {{ with resources.Get (strings.TrimPrefix "/" site.Params.portrait.path) | fingerprint }}
+      <img class="circle" src="{{ .RelPermalink }}" alt="{{ site.Params.portrait.alt }}" width="124" height="124" fetchpriority="high">
+    {{ end }}
+    <h1>{{ site.Title }}</h1>
+    <strong>{{ site.Params.homeSubtitle }}</strong>
+    <p>{{ i18n "intro" }}</p>
+    <div class="actions">
+      <a class="primary" href="{{ "projects/" | relLangURL }}">{{ i18n "viewWork" }} →</a>
+      <a href="{{ "about/" | relLangURL }}">{{ i18n "aboutMe" }}</a>
     </div>
+    <div class="social">
+      {{ range where site.Params.social "name" "ne" "buy-me-a-coffee" }}
+        <a href="{{ .url }}" rel="me noopener">{{ partial "svg.html" . }}{{ index (dict "email" "Email" "github" "GitHub" "linkedin" "LinkedIn") .name }}</a>
+      {{ end }}
+    </div>
+  </header>
+</main>
 {{ end }}

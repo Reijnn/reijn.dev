@@ -8,7 +8,8 @@
     "start": "npm run -s diagrams && hugo serve",
     "build": "npm run -s diagrams && hugo --minify",
     "build:preview": "npm run -s diagrams && hugo --buildDrafts --buildFuture --minify",
-    "clean": "rm -rf public resources assets/diagrams"
+    "clean": "rm -rf public resources assets/diagrams",
+    "check": "npm run -s diagrams && node scripts/quality/check.mjs"
   },
   "devDependencies": {
     "hugo-bin": "^0.167.0",

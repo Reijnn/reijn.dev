@@ -2,6 +2,7 @@
 title: "Over"
 description: "Niels Reijn: technical business analyst bij de Douane, managementconsultant bij ilionx, software engineer van origine, en groepscommandant en instructeur bij de reserve."
 headline: "Technisch Business Analist en Software Engineer"
+cardLine: "Managementconsultant, ilionx"
 profile: technical
 noindex: true # keep the CV out of search results
 sitemap:

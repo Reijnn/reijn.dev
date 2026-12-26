@@ -1,15 +1,9 @@
 <footer class="footer">
-    <div class="footer__inner">
-        <div class="footer__content">
-            <span>&copy; {{ now.Year }}</span>
-            <span>{{ site.Copyright | safeHTML }}</span>
-        </div>
-    </div>
-    {{- with site.Params.footer.bottomText }}
-    <div class="footer__inner">
-        <div class="footer__content">
-            {{ range . }}<span>{{ . | safeHTML }}</span>{{ end }}
-        </div>
-    </div>
-    {{- end }}
+  <span>© {{ now.Year }} {{ site.Title }}</span>
+  {{ site.Copyright | safeHTML }}
+  {{ with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
+  {{ range site.Params.social }}
+    {{ if eq .name "github" }}<a href="{{ .url }}">GitHub</a>{{ end }}
+    {{ if eq .name "buy-me-a-coffee" }}<a href="{{ .url }}">{{ i18n "coffee" }}</a>{{ end }}
+  {{ end }}
 </footer>

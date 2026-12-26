@@ -1,12 +1,12 @@
 {{ define "main" }}
     {{ $img := partialCached "book-image.html" . . }}
     <div class="content">
-        <main class="post">
+        <main id="content" class="post">
             <article class="book-single">
                 {{ partial "book-cover.html" (dict "page" . "img" $img "lazy" false) }}
 
                 <div class="book-meta">
-                    <h2 class="post-title">{{ .Title }}</h2>
+                    <h1 class="post-title">{{ .Title }}</h1>
                     {{ with .Params.author }}<p class="book-author">{{ . }}</p>{{ end }}
                     {{ partial "book-rating.html" . }}
                     {{ if eq .Params.status "reading" }}
@@ -24,6 +24,8 @@
                 <div class="post-content">
                     {{ with .Description }}<p>{{ . }}</p>{{ end }}
                     {{ .Content }}
+                    {{ with .Params.takeaway }}<h2>{{ i18n "takeaway" }}</h2><p>{{ . }}</p>{{ end }}
+                    {{ partial "reading.html" . }}
                 </div>
             {{ end }}
 

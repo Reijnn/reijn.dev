@@ -1,4 +1,6 @@
 ---
+group: professional
+featured: true
 title: "Technisch Business Analist - Douane Nederland"
 description: "Technische bedrijfsanalyse bij de Douane: bedrijfseisen vertalen naar technische specificaties en roadmaps voor strategische initiatieven."
 date: 2026-02-01T00:00:00+01:00
@@ -12,15 +14,14 @@ tags:
 
 __Afdeling__: Data & Digitalisering, Utrecht
 
-__Verantwoordelijkheden__
+## Van vraag naar roadmap
 
-* Technische en bedrijfsanalyses uitvoeren voor strategische initiatieven en systeemverbeteringen
-* Bedrijfseisen vertalen naar technische specificaties en implementatieroadmaps
-* Verbeterkansen signaleren in douaneprocessen en digitale systemen
-* Opkomende technologieën beoordelen op hun toepasbaarheid voor de organisatie
-* Samenwerken met stakeholders op technische en niet-technische afdelingen
-* De huidige situatie analyseren en vastleggen, en datagedreven oplossingen voorstellen
+Een wijziging in een douaneproces moet duidelijk zijn voor zowel de mensen die het werk uitvoeren als de ontwikkelaars die de wijziging bouwen. Ik begin met het vastleggen van het huidige proces en onderzoek waar de betrokken systemen beter kunnen werken.
 
-__Toegepaste technologieën__
+## De afweging
 
-Business-analyse, technische strategie, Azure-technologieën, data-analyse, agile werkwijzen, kennis van het douanedomein
+Samen met collega’s uit de uitvoering en de techniek maak ik de vraag concreet. Met data-analyse toets ik verbetervoorstellen en ik beoordeel of technologieën zoals Azure bij de behoeften van de organisatie passen.
+
+## Wat het team krijgt
+
+Ik vertaal de bevindingen naar technische specificaties en een implementatieroadmap. De specificaties beschrijven wat er moet veranderen. De roadmap geeft de mensen die het werk plannen een volgorde om met het ontwikkelteam te bespreken.

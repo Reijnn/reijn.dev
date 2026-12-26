@@ -159,15 +159,15 @@ education:
 
 certifications:
   # Names, issuers and dates follow LinkedIn (checked 2026-11-01); OTO, BOKL and the expected courses come from the old CV.
-  - { name: Leading SAFe, issuer: Scaled Agile, date: "2026-11", expected: true, profiles: [technical] }
+  - { name: Leading SAFe, issuer: Scaled Agile, date: "2027-03", expected: true, profiles: [technical] }
   - { name: Professional Scrum Master II (PSM II), issuer: Scrum.org, date: "2019-10", profiles: [technical] }
   - { name: Professional Scrum Master I (PSM I), issuer: Scrum.org, date: "2017-12", profiles: [technical] }
   - { name: Enhanced Professional Attitude Course (EPAC), issuer: Motion5, date: "2024-07", profiles: [technical] }
   - { name: Exellior Training, issuer: springbehaviour, date: "2020-06", profiles: [technical] }
   # Military, newest first; expected: true for a course not completed yet
   - { name: ECOD Opleider, issuer: Expertisecentrum Opleidingskunde Defensie (ECOD), date: "2027-02", expected: true, profiles: [military] }
-  - { name: ECOD Mentor, issuer: Expertisecentrum Opleidingskunde Defensie (ECOD), date: "2026-11", expected: true, profiles: [military] }
-  - { name: Schietinstructeur Geweer, issuer: Opleidings- en Trainingscentrum Manoeuvre (OTCMan), date: "2026-11", expected: true, profiles: [military] }
+  - { name: ECOD Mentor, issuer: Expertisecentrum Opleidingskunde Defensie (ECOD), date: "2027-01", expected: true, profiles: [military] }
+  - { name: Schietinstructeur Geweer, issuer: Opleidings- en Trainingscentrum Manoeuvre (OTCMan), date: "2027-02", expected: true, profiles: [military] }
   - { name: KI OVG Urban Warfare, issuer: Opleidings- en Trainingscentrum Manoeuvre (OTCMan), date: "2026-05", profiles: [military] }
   - { name: ECOD Praktijkleermeester, issuer: Expertisecentrum Opleidingskunde Defensie (ECOD), date: "2025-08", profiles: [military] }
   - { name: Groepscommandant, issuer: Koninklijke Militaire School (KMS), date: "2025-04", profiles: [military] }

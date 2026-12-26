@@ -1,4 +1,6 @@
 ---
+takeaway: "Before settling on an estimate, check how long similar projects actually took. That gives the team a reference point beyond its first guess."
+reading: [/posts/2023/communication]
 title: "Thinking, Fast and Slow"
 author: "Daniel Kahneman"
 isbn: "9780141033570"

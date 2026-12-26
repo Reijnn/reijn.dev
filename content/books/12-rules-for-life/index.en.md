@@ -1,4 +1,5 @@
 ---
+takeaway: "Compare progress with where you started. For a new skill, keep an early attempt and revisit it after a month of practice."
 title: "12 Rules for Life"
 author: "Jordan B. Peterson"
 isbn: "9780141988511"
