@@ -17,4 +17,4 @@ __Afdeling__: COMMIT, Utrecht
 
 __Certificaten__
 
-Professional Scrum Master I (2017) · Professional Scrum Master II (2019) · Leading SAFe (verwacht november 2026)
+Professional Scrum Master I (2017) · Professional Scrum Master II (2019) · Leading SAFe (verwacht maart 2027)
