@@ -105,7 +105,7 @@ async function browserChecks(base) {
 }
 
 async function scores(base) {
-  const chrome = await launch({chromePath:chromium.executablePath(), chromeFlags:['--headless','--disable-gpu']});
+  const chrome = await launch({chromePath:chromium.executablePath(), chromeFlags:['--headless','--disable-gpu', ...(process.env.CI ? ['--no-sandbox'] : [])]}); // Ubuntu runners block Chrome's sandbox
   try {
     for (const route of ['','posts/']) {
       const {lhr} = await lighthouse(base+route, {port:chrome.port,onlyCategories:['performance','accessibility'],logLevel:'error'});
