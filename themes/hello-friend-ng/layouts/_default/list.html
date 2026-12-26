@@ -1,10 +1,8 @@
 {{ define "main" }}
-    {{/* Projects on one page, so none hide on page 2; other lists keep the site's page size */}}
-    {{ $paginator := "" }}
-    {{ if eq .Section "projects" }}{{ $paginator = .Paginate .Data.Pages 1000 }}{{ else }}{{ $paginator = .Paginate .Data.Pages }}{{ end }}
+    {{ $paginator := .Paginate .Data.Pages }}
 
     <div class="content">
-        <main class="posts">
+        <main id="content" class="posts">
             <h1>{{ .Title }}</h1>
 
             {{ if .Content }}

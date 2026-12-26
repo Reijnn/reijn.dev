@@ -1,0 +1,28 @@
+{{ $posts := (site.GetPage "/posts").RegularPages }}
+{{ if .Params.collection }}
+  <section class="more">
+    <h2>{{ i18n "seriesTitle" }}</h2>
+    <ol>
+      {{ range (where $posts "Params.collection" .Params.collection).ByDate }}
+        <li>{{ if eq . $ }}<strong aria-current="page">{{ .Title }}</strong>{{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</li>
+      {{ end }}
+    </ol>
+  </section>
+{{ end }}
+{{ $related := slice }}
+{{ with .Params.topics }}
+  {{ range where $posts "Params.topics" "intersect" . }}
+    {{ if and (ne . $) (or (not $.Params.collection) (ne .Params.collection $.Params.collection)) }}
+      {{ $related = $related | append . }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ range .Params.reading }}
+  {{ with site.GetPage . }}{{ $related = $related | append . }}{{ else }}{{ errorf "Missing reading link %s on %s" . $.RelPermalink }}{{ end }}
+{{ end }}
+{{ with first 3 $related }}
+  <section class="more">
+    <h2>{{ i18n "related" }}</h2>
+    <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+  </section>
+{{ end }}

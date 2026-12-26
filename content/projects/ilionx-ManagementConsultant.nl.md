@@ -1,4 +1,5 @@
 ---
+group: professional
 title: "Managementconsultant - ilionx"
 description: "Managementconsultant bij ilionx sinds 2024, gedetacheerd bij de Douane als product owner en technisch business analist."
 date: 2024-01-01T00:00:00+01:00

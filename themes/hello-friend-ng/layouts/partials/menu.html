@@ -1,10 +1,10 @@
-<nav class="menu">
+<nav class="menu" id="navigation" aria-label="{{ i18n "menu" }}">
     <ul class="menu__inner">
         {{- $currentPage := . -}}
         {{ range .Site.Menus.main.ByWeight -}}
             {{- $url := .URL | relLangURL }}
             {{- /* "page" on the entry itself, "true" on a page under it, like a post under Posts */}}
-            <li><a href="{{ $url }}"{{ if eq $url $currentPage.RelPermalink }} aria-current="page"{{ else if hasPrefix $currentPage.RelPermalink $url }} aria-current="true"{{ end }}>{{ .Name }}</a></li>
+            <li><a href="{{ $url }}"{{ if eq $url $currentPage.RelPermalink }} aria-current="page"{{ else if hasPrefix $currentPage.RelPermalink $url }} aria-current="true"{{ end }}>{{ i18n (printf "nav%s" .Identifier) }}</a></li>
         {{- end }}
     </ul>
 </nav>

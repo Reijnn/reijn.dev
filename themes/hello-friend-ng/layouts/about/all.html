@@ -5,10 +5,9 @@
 {{ $p := .Params.profile }}
 {{ $cv := hugo.Data.cv }}
 <div class="content">
-    <main class="post cv">
+    <main id="content" class="post cv">
         {{/* Above the header, so the switch sits in the same spot on both versions whatever the header holds */}}
         <div class="cv-top">
-            {{ partial "translations.html" . }}
             <nav class="cv-switch" aria-label="CV">
                 {{ range $v := slice (dict "path" "/about" "label" "cvCivilian") (dict "path" "/about/military" "label" "cvMilitary") }}
                     {{ with site.GetPage $v.path }}<a href="{{ .RelPermalink }}"{{ if eq .Params.profile $p }} aria-current="page"{{ end }}>{{ i18n $v.label }}</a>{{ end }}

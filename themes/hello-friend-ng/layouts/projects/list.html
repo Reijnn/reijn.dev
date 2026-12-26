@@ -1,0 +1,22 @@
+{{ define "main" }}
+<main class="journal" id="content">
+  <h1>{{ .Title }}</h1>
+  {{ range $group := slice "professional" "personal" "military" }}
+    {{ with where $.RegularPages "Params.group" $group }}
+      <section>
+        <h2>{{ i18n $group }}</h2>
+        {{ range where . "Params.featured" true }}{{ partial "entry.html" . }}{{ end }}
+        {{ range where . "Params.featured" "ne" true }}{{ partial "entry.html" . }}{{ end }}
+        {{ if eq $group "personal" }}
+          <a class="entry" href="https://github.com/brian7704/OpenTAKServer/commits?author=Reijnn">
+            <span><strong>OpenTAKServer ↗</strong><span class="summary">{{ i18n "tak" }}</span></span>
+          </a>
+          <a class="entry" href="https://github.com/rhazdon/hugo-theme-hello-friend-ng/commits?author=Reijnn">
+            <span><strong>hello-friend-ng ↗</strong><span class="summary">{{ i18n "hugoContrib" }}</span></span>
+          </a>
+        {{ end }}
+      </section>
+    {{ end }}
+  {{ end }}
+</main>
+{{ end }}

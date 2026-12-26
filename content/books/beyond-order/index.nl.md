@@ -1,4 +1,5 @@
 ---
+takeaway: "Bekijk een routine opnieuw als de omstandigheden veranderen. Welk deel lost het oorspronkelijke probleem nog op en welk deel is een gewoonte geworden?"
 title: "Beyond Order"
 author: "Jordan B. Peterson"
 isbn: "9780241407622"

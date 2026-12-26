@@ -1,4 +1,6 @@
 ---
+takeaway: "Vervang ‘je luistert nooit’ door een concrete observatie en een verzoek. Vraag de ander om samen te vatten wat die heeft gehoord."
+reading: [/posts/2023/communication]
 title: "Nonviolent Communication"
 author: "Marshall B. Rosenberg"
 isbn: "9781892005281"

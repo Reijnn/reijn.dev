@@ -1,9 +1,6 @@
 {{ define "main" }}
   <div class="content">
-    <main class="post">
-
-      {{ partial "translations.html" . }}
-
+    <main id="content" class="post">
       <article>
         <h1 class="post-title"{{ with .File }} style="view-transition-name: post-{{ .UniqueID }}"{{ end }}>
           <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
@@ -64,7 +61,7 @@
         </div>
       {{- end }}
 
-      {{ partial "pagination-single.html" . }}
+      {{ partial "reading.html" . }}
 
       {{ with .Site.Params.Utterances }}{{ if .Repository }}
       {{/* Start utterances in the current theme; main.js switches it when the theme is toggled */}}

@@ -1,4 +1,6 @@
 ---
+takeaway: "Als iemand een fout meldt, vraag dan waardoor die kon ontstaan. De eerste reactie bepaalt mede of de volgende fout ook boven tafel komt."
+reading: [/posts/2023/communication]
 title: "Teamveiligheid"
 author: "Bas Kodden"
 isbn: "9789493506152"

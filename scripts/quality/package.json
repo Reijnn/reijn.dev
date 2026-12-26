@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "axe-core": "^4.14.0",
+    "lighthouse": "^12.8.2",
+    "playwright": "^1.64.1",
+    "chrome-launcher": "^1.2.3"
+  }
+}

@@ -1,25 +1,41 @@
 {{ define "main" }}
-    <div class="content-center">
-        <main>
-            <div>
-                {{ with .Site.Params.Portrait.Path }}{{ with resources.Get (strings.TrimPrefix "/" .) | fingerprint }}
-                <img src="{{ .RelPermalink }}" class="circle" alt="{{ site.Params.Portrait.Alt }}" width="{{ site.Params.Portrait.MaxWidth }}" height="{{ site.Params.Portrait.MaxHeight }}" fetchpriority="high" />
-                {{ end }}{{ end }}
-
-                <h1>{{ .Site.Title }}</h1>
-
-                {{- with .Site.Params.homeSubtitle }}
-                    <p>{{.}}</p>
-                {{- end }}
-
-                {{- with .Site.Params.social }}
-                    <div>
-                        {{ range . -}}
-                            &nbsp; <a href="{{ .url }}" rel="me noopener" title="{{ .name | humanize }}">{{ partial "svg.html" . }}</a> &nbsp;
-                        {{- end -}}
-                    </div>
-                {{- end }}
-            </div>
-        </main>
+<main id="content" class="journal home">
+  <header class="intro">
+    {{ with resources.Get (strings.TrimPrefix "/" site.Params.portrait.path) | fingerprint }}
+      <img class="circle" src="{{ .RelPermalink }}" alt="{{ site.Params.portrait.alt }}" width="124" height="124" fetchpriority="high">
+    {{ end }}
+    <h1>{{ site.Title }}</h1>
+    <strong>{{ site.Params.homeSubtitle }}</strong>
+    <p>{{ i18n "intro" }}</p>
+    <div class="actions">
+      <a class="primary" href="{{ "projects/" | relLangURL }}">{{ i18n "viewWork" }} →</a>
+      <a href="{{ "about/" | relLangURL }}">{{ i18n "aboutMe" }}</a>
     </div>
+    <div class="social">
+      {{ range where site.Params.social "name" "ne" "buy-me-a-coffee" }}
+        <a href="{{ .url }}" rel="me noopener">{{ partial "svg.html" . }}{{ index (dict "email" "Email" "github" "GitHub" "linkedin" "LinkedIn") .name }}</a>
+      {{ end }}
+    </div>
+  </header>
+  {{ with site.GetPage "/posts" }}
+    <section>
+      <div class="heading"><h2>{{ i18n "latest" }}</h2><a href="{{ .RelPermalink }}">{{ i18n "allPosts" }} →</a></div>
+      {{ range first 3 .RegularPages.ByDate.Reverse }}
+        <a class="entry" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format "Jan 2006" .Date }}</time></a>
+      {{ end }}
+    </section>
+  {{ end }}
+  {{ with site.GetPage "/projects" }}
+    <section>
+      <div class="heading"><h2>{{ i18n "selected" }}</h2><a href="{{ .RelPermalink }}">{{ i18n "allWork" }} →</a></div>
+      {{ range where .RegularPages "Params.featured" true }}{{ partial "entry.html" . }}{{ end }}
+    </section>
+  {{ end }}
+  {{ with where (site.GetPage "/books").RegularPages "Params.status" "reading" }}
+    <section>
+      <div class="heading"><h2>{{ i18n "reading" }}</h2><a href="{{ "books/" | relLangURL }}">{{ i18n "allBooks" }} →</a></div>
+      {{ range . }}<a class="entry" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ .Params.author }}</span></a>{{ end }}
+    </section>
+  {{ end }}
+</main>
 {{ end }}

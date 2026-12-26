@@ -32,7 +32,7 @@ posts = "/posts/:year/:month/:title/"
 linkify = true
 
 [markup.highlight]
-style = "monokai"
+style = "github-dark"
 codeFences = true
 
 [taxonomies]
@@ -50,9 +50,9 @@ dateformShort = "Jan 2"
 dateformNum = "2006-01-02"
 dateformNumTime = "2006-01-02 15:04"
 
-description = "Niels Reijn — Software Engineer, Management Consultant, and Product Owner. Writing about technology, privacy, and development."
+description = "Niels Reijn — Technical Business Analyst and Software Engineer. Writing about technology, privacy, and development."
 
-homeSubtitle = "Software Engineer"
+homeSubtitle = "Technical Business Analyst & Software Engineer"
 
 themeColor = "#1b1c1d"
 
@@ -77,7 +77,7 @@ mask = "#1b1c1d" # Safari pinned-tab icon color
 [params.logo]
 logoMark = ">"
 logoText = "$ cd /home/"
-logoCursorColor = "#dcdcdc"
+logoCursorColor = "var(--accent)"
 
 [params.utterances]
 repository = "Reijnn/reijn.dev"
@@ -119,6 +119,10 @@ weight = 1
 locale = "nl-NL"
 label = "Nederlands"
 weight = 2
+
+[languages.nl.params]
+homeSubtitle = "Technisch businessanalist en softwareontwikkelaar"
+description = "Niels Reijn — technisch businessanalist en softwareontwikkelaar. Artikelen over software, privacy en technologie."
 
 [menus]
 [[menus.main]]

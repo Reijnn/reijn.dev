@@ -1,4 +1,5 @@
 ---
+group: military
 title: "Geweerschutter - Koninklijke Landmacht"
 description: "Geweerschutter bij de Nationale Reserve (Natres) van de Koninklijke Landmacht, infanterie bewaken en beveiligen, naast een civiele baan."
 date: 2021-02-01T00:00:00+01:00

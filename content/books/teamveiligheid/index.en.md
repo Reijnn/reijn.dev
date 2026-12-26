@@ -1,4 +1,6 @@
 ---
+takeaway: "When someone reports a mistake, ask what made it possible. The first response helps determine whether the next mistake will surface."
+reading: [/posts/2023/communication]
 title: "Teamveiligheid"
 author: "Bas Kodden"
 isbn: "9789493506152"

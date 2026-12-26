@@ -1,4 +1,6 @@
 ---
+topics: [privacy, software]
+collection: reijn
 title: "Verbeteringen aan reijn.dev: Prestaties, Privacy en een eigen thema fork"
 date: 2026-04-05T12:00:00+02:00
 draft: false

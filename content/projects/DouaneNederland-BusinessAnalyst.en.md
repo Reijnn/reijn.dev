@@ -1,4 +1,6 @@
 ---
+group: professional
+featured: true
 title: "Technical Business Analyst - Douane Nederland"
 description: "Technical business analysis at Dutch Customs: turning business requirements into technical specifications and roadmaps for strategic initiatives."
 date: 2026-02-01T00:00:00+01:00
@@ -12,15 +14,14 @@ tags:
 
 __Department__: Afdeling Data & Digitalisering, Utrecht
 
-__Responsibilities__
+## From a request to a roadmap
 
-* Conduct technical and business analysis for strategic initiatives and system improvements
-* Translate business requirements into technical specifications and implementation roadmaps
-* Identify optimization opportunities across customs operations and digital systems
-* Evaluate emerging technologies and their applicability to organizational needs
-* Collaborate with stakeholders across technical and non-technical departments
-* Document current state analysis and propose data-driven solutions for business challenges
+A proposed change to a customs process has to make sense to the people running it and to the engineers implementing it. My work starts with documenting the current process and identifying where the systems involved could work better.
 
-__Applied Technologies__
+## How I approach the decision
 
-Business Analysis, Technical Strategy, Azure technologies, Data Analysis, Agile methodologies, Customs domain expertise
+I work with operational and technical colleagues to clarify the requirement. I use data analysis to test proposed improvements and assess whether technologies such as Azure fit the organisation’s needs.
+
+## What the team gets
+
+I turn those findings into technical specifications and an implementation roadmap. The specifications describe what needs to change. The roadmap gives the people planning the work a sequence to discuss with the development team.

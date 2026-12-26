@@ -1,16 +1,15 @@
 {{ define "main" }}
     <div class="content">
-        <main class="post">
-
-            {{ partial "translations.html" . }}
-
+        <main id="content" class="post">
             <article>
-                <h2 class="post-title"{{ with .File }} style="view-transition-name: post-{{ .UniqueID }}"{{ end }}><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></h2>
+                <h1 class="post-title"{{ with .File }} style="view-transition-name: post-{{ .UniqueID }}"{{ end }}><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></h1>
 
                 <div class="post-content">
+                    {{ if .Date.After now }}<p>{{ i18n "upcoming" }} · {{ time.Format "Jan 2006" .Date }}</p>{{ end }}
                     {{ .Content }}
                 </div>
             </article>
+            <p><a href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a></p>
 
             <hr />
 

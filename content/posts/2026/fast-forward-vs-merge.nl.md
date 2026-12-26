@@ -1,4 +1,5 @@
 ---
+topics: [software]
 title: "Fast-forward of merge commit? Getekend met Pele"
 date: 2026-10-18T12:00:00+02:00
 draft: false

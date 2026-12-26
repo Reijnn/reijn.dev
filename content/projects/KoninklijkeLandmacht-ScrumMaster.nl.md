@@ -1,4 +1,5 @@
 ---
+group: professional
 title: "Scrum Master - Koninklijke Landmacht"
 description: "Scrum Master bij de Koninklijke Landmacht vanaf januari 2027, via ilionx, bij COMMIT in Utrecht."
 date: 2027-01-01T00:00:00+01:00

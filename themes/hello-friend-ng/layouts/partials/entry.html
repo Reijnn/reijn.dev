@@ -1,0 +1,9 @@
+<a class="entry" href="{{ .RelPermalink }}"{{ with .Params.topics }} data-topics="{{ delimit . " " }}"{{ end }}>
+  <span><strong>{{ .Title }}</strong>{{ with .Description }}<span class="summary">{{ . }}</span>{{ end }}</span>
+  {{ if eq .Section "posts" }}
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format "Jan 2006" .Date }}</time>
+  {{ else if .Date.After now }}
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ i18n "upcoming" }} · {{ time.Format "Jan 2006" .Date }}</time>
+  {{ else if not .Params.featured }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Year }}</time>
+  {{ else }}<span aria-hidden="true">→</span>{{ end }}
+</a>

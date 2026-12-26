@@ -1,4 +1,5 @@
 ---
+takeaway: "Revisit a routine when circumstances change. Which part still solves the original problem, and which part has become a habit?"
 title: "Beyond Order"
 author: "Jordan B. Peterson"
 isbn: "9780241407622"

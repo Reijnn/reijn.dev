@@ -1,18 +1,18 @@
 <header class="header">
-    <span class="header__inner">
+    <div class="header__inner">
         {{ partial "logo.html" . }}
 
-        <span class="header__right">
+        <div class="header__right">
             {{- if len .Site.Menus }}
-                {{ partial "menu.html" . }}
-                <button type="button" class="menu-trigger" aria-label="{{ i18n "menu" }}" aria-expanded="false">
+                <button type="button" class="menu-trigger" aria-label="{{ i18n "menu" }}" aria-controls="navigation" aria-expanded="false">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                         <path d="M0 0h24v24H0z" fill="none"/>
                         <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
                     </svg>
                 </button>
+                {{ partial "menu.html" . }}
             {{- end }}
-
+            {{ partial "translations.html" . }}
             {{- if .Site.Params.EnableThemeToggle }}
                 <button type="button" class="theme-toggle not-selectable" aria-label="{{ i18n "toggleTheme" }}"><svg class="theme-toggler" width="24" height="24" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
    <path d="M22 41C32.4934 41 41 32.4934 41 22C41 11.5066 32.4934 3 22
@@ -20,6 +20,6 @@
    13.7157 13.7157 7 22 7V37C13.7157 37 7 30.2843 7 22Z"/>
  </svg></button>
             {{- end}}
-        </span>
-    </span>
+        </div>
+    </div>
 </header>

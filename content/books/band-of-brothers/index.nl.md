@@ -1,4 +1,5 @@
 ---
+takeaway: "Door samen te trainen leerde Easy Company onder druk gezamenlijk te handelen. Welke beslissingen zou je als team samen moeten oefenen?"
 title: "Band of Brothers"
 author: "Stephen E. Ambrose"
 isbn: "9781501179402"

@@ -1,4 +1,5 @@
 ---
+takeaway: "Meet vooruitgang ten opzichte van je eigen beginpunt. Bewaar bij een nieuwe vaardigheid een eerste poging en bekijk die na een maand oefenen opnieuw."
 title: "12 Rules for Life"
 author: "Jordan B. Peterson"
 isbn: "9780141988511"
